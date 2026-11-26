@@ -303,3 +303,7 @@ The project's original code is under the [MIT License](LICENSE). **That license 
 逐项作者、来源、许可及使用范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。转载或修改内容时请保留对应署名、许可链接和改动说明。
 
 Per-item authors, sources, licenses and scope are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Keep the attribution, license link and a note of changes when you reuse or modify content.
+
+## Author / 作者
+
+Created by **Bryce Yu (野生Bryce)** · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3)
