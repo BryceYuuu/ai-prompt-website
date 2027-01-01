@@ -306,4 +306,4 @@ Per-item authors, sources, licenses and scope are listed in [THIRD_PARTY_NOTICES
 
 ## Author / 作者
 
-Created by **Bryce Yu (野生Bryce)** · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3) · [X](https://x.com/humanpatch_) · [Threads](https://www.threads.com/@bryceyzy) · [Dev.to](https://dev.to/humanpatch) · 微信公众号：`野生Bryce`
+Created by **Bryce Yu (野生Bryce)** · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3) · [X](https://x.com/humanpatch_) · [Threads](https://www.threads.com/@bryceyzy) · [Dev.to](https://dev.to/humanpatch)
